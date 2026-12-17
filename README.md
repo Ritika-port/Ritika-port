@@ -1,5 +1,4 @@
 # 💫About Me :
-👩‍💻 About Me
 
 - 🔭 Currently working on: Practical HR projects focused on talent strategy, organisational development and people management.
 - 🤝 Looking to collaborate on: Strategic HR, Talent Management, HR Business Partnering and organisational projects.
